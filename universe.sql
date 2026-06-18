@@ -246,7 +246,7 @@ ALTER TABLE ONLY public.star ALTER COLUMN star_id SET DEFAULT nextval('public.st
 INSERT INTO public.galaxy VALUES (1, 'Milky Way', 'Spiral', 150000, 0.03, true);
 INSERT INTO public.galaxy VALUES (2, 'Andromeda', 'Spiral', 220000, 2.50, true);
 INSERT INTO public.galaxy VALUES (3, 'Triangulum', 'Spiral', 60000, 3.00, true);
-INSERT INTO public.galaxy VALUES (4, 'Whirpool', 'Spiral', 111000, 31.00, true);
+INSERT INTO public.galaxy VALUES (4, 'Whirlpool', 'Spiral', 111000, 31.00, true);
 INSERT INTO public.galaxy VALUES (5, 'Sombrero', 'Spiral', 105000, 30.00, true);
 INSERT INTO public.galaxy VALUES (6, 'Large Magellanic Cloud', 'Spiral', 33200, 0.16, true);
 
@@ -310,7 +310,7 @@ INSERT INTO public.space_mission VALUES (3, 'Curiosity Rover', 2011, true);
 
 INSERT INTO public.star VALUES (1, 'Sun', 1, 1, 5500, false, 4600);
 INSERT INTO public.star VALUES (2, 'Proxima Centauri', 2, 0.12, 2883, true, 485);
-INSERT INTO public.star VALUES (3, 'Siruis', 1, 2.02, 9940, true, 250);
+INSERT INTO public.star VALUES (3, 'Sirius', 1, 2.02, 9940, true, 250);
 INSERT INTO public.star VALUES (4, 'Betelgeuse', 3, 14, 3300, false, 9);
 INSERT INTO public.star VALUES (5, 'Rigel', 4, 22, 12100, true, 8);
 INSERT INTO public.star VALUES (6, 'Alpha Centauri A', 5, 1.1, 5800, true, 6);
